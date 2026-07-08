@@ -1,0 +1,6 @@
+@KVINT.API_HostAddress = http://localhost:5286
+
+GET {{KVINT.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

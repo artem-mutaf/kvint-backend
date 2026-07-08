@@ -1,0 +1,20 @@
+## Build outputs
+bin/
+obj/
+
+## IDE
+.idea/
+.vs/
+*.user
+*.suo
+
+## Local tools
+.claude/
+
+## Sensitive / local config
+appsettings.Local.json
+*.pfx
+*.p12
+
+## Logs
+*.log
